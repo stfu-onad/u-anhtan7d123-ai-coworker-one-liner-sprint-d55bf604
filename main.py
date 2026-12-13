@@ -1,3 +1,4 @@
+# AI coworker one-liner entry: writes the line to /output/entry.txt.
 import os
 
 LINE = "My AI coworker finished my report, my slides, and my excuses — now HR asks why I need a chair."
